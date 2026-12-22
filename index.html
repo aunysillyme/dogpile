@@ -979,7 +979,7 @@ function codeFor(u){
   /* keyed on the HOST, not the full path: a crew thrashing a site is one crew,
      whether the person was handed the homepage or a deep link. Which page they
      start on is the target, and the switcher moves everyone together. */
-  var host=normTarget(u).split("/")[0]; if(!host)return "";
+  var host=normTarget(u).split(/[\/?#]/,1)[0]; if(!host)return "";
   var lab=(host.split(".")[0]||"site").replace(/[^a-z0-9]/g,"").toUpperCase().slice(0,6)||"SITE";
   var x=2166136261;
   for(var i=0;i<host.length;i++){x^=host.charCodeAt(i);x=(x*16777619)>>>0;}
