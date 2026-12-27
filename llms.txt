@@ -1,0 +1,11 @@
+# Dogpile
+
+> Collaborative website QA and red-teaming web app: assign every tester a unique lane, prevent duplicate bug reports, and track untested areas live.
+
+Live app: https://aunysillyme.github.io/dogpile/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/dogpile/blob/main/README.md): How lane-based website red-teaming works, architecture, and common questions.
+- [Frontend source](https://github.com/aunysillyme/dogpile/blob/main/index.html): Single-file HTML, CSS, and vanilla JavaScript app.
+- [More projects by Auny](https://aunysillyme.dev): Open-source AI tools and web apps by AunySillyMe.
