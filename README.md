@@ -1,6 +1,6 @@
 # Dogpile
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme-dev/dogpile/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme-dev/dogpile)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme/dogpile/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme/dogpile)
 
 Group red-teaming that stops the pile-on.
 
@@ -59,3 +59,21 @@ Made in a 30-minute live build window for **[Camp AI](https://campai.space)**, S
 Camp AI is run by Cortex Research Group: a theme drops, everyone builds against the clock, then everyone rates everyone. It is the reason this exists, and the 30 minutes is the point.
 
 Shout out to Mansa for running it: [@NFTmansa](https://x.com/NFTmansa) on X, [NFTcolumn](https://github.com/NFTcolumn) on GitHub. The platform itself is open source under MIT: [cortexresearch/camp-ai-platform](https://github.com/cortexresearch/camp-ai-platform).
+
+## Common questions
+
+### What is Dogpile used for?
+
+Dogpile is a collaborative website QA and red-teaming web app for bug bashes. You point a team at any URL, and each tester gets a distinct testing lane so nobody files duplicate bugs while untested areas stay visible.
+
+### How does Dogpile prevent duplicate bug reports during a bug bash?
+
+It splits coverage into ten focused lanes (such as forms, small screens, keyboard navigation, edge inputs, and core flows) and hands each tester the emptiest lane on a shared live board.
+
+### Do testers need to install anything?
+
+No. Open [aunysillyme.github.io/dogpile](https://aunysillyme.github.io/dogpile/), enter a target URL and room code, and share the room link with your crew.
+
+### What stack powers Dogpile?
+
+Dogpile uses a zero-dependency single-file HTML/CSS/JS frontend on GitHub Pages paired with a Cloudflare Worker backend for real-time room state.
